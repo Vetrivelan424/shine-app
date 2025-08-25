@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.btn {
+  @apply border border-black p-2 hover:bg-pink-400 hover:border-pink-400 hover:text-white rounded-xl;
+}
+
+.btn-cart{
+  @apply border border-pink-400 p-2 bg-pink-400 hover:bg-transparent hover:border-black hover:text-black text-white rounded-full;
+}
